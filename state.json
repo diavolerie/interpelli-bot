@@ -11641,10 +11641,5 @@
       "c4680257daa25312"
     ]
   },
-  "errors": {
-    "USR Lombardia - Mantova": {
-      "count": 1,
-      "alerted": false
-    }
-  }
+  "errors": {}
 }

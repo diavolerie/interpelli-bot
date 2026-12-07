@@ -1431,6 +1431,7 @@
       "66dda125e1924d01",
       "6dff7c384e9ded43",
       "710653f91dd64d07",
+      "767e39101fba5a75",
       "807d3d143b8f8b53",
       "8120d84ca35a859f",
       "914513f7d60add21",
@@ -3903,6 +3904,7 @@
       "008e24c76b5bee04",
       "02a69cf9fe3abc9f",
       "0753f69e04992164",
+      "118b9e8a1d8a5a2a",
       "12f7b002c7031179",
       "262c81fa5edd3ad6",
       "335f80ab7e376cac",
@@ -3919,6 +3921,7 @@
       "99e4a9e554e108f2",
       "9ceef7a9ec23940c",
       "a744786f6b0ac4ba",
+      "c92158927f7b95bd",
       "fedcad48f084ced9"
     ],
     "https://www.icgalvani.edu.it/": [
@@ -5296,6 +5299,7 @@
     "https://comprensivogaggiano.edu.it/": [
       "008e24c76b5bee04",
       "02a69cf9fe3abc9f",
+      "118b9e8a1d8a5a2a",
       "12f7b002c7031179",
       "42259a84bfdb6408",
       "470a27eb43fe8fd6",
@@ -5370,7 +5374,7 @@
   "failures": {
     "http://www.istitutoargentia.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "ARGENTIA-MAJORANA",
@@ -5380,7 +5384,7 @@
     },
     "http://www.europaunitaenriques.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "EUROPA UNITA",
@@ -5390,7 +5394,7 @@
     },
     "http://WWW.ICMARTIRILIBERTA.IT": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "I.C. CITTA' DI CHIARI",
@@ -5400,7 +5404,7 @@
     },
     "http://www.icsviacrocerossa.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "I.C. MARGHERITA HACK",
@@ -5410,7 +5414,7 @@
     },
     "http://wwwicdello.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC AGOSTI DELLO",
@@ -5420,7 +5424,7 @@
     },
     "http://www.icscaterinamagenta.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC CARLO FONTANA",
@@ -5430,7 +5434,7 @@
     },
     "http://www.istitutoconfalonieri.gov.": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC CONFALONIERI",
@@ -5440,7 +5444,7 @@
     },
     "http://www.iscabrinii.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC F. S. CABRINI",
@@ -5450,7 +5454,7 @@
     },
     "http://www.istitutocomprensivogalilei.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC GALILEI",
@@ -5460,17 +5464,17 @@
     },
     "http://www.ddmortara.it/wordpress/": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "Timeout",
       "name": "IC MORTARA",
       "url": "http://www.ddmortara.it/wordpress/",
-      "error": "HTTPConnectionPool(host='www.ddmortara.it', port=80): Max retries exceeded with url: /wordpress/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ddmortara.it', port=80) at 0x75238d83fbd0>, 'C",
+      "error": "HTTPConnectionPool(host='www.ddmortara.it', port=80): Max retries exceeded with url: /wordpress/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ddmortara.it', port=80) at 0x7a980bb39a50>, 'C",
       "alerted": true
     },
     "http://www.icfrisimelegnano.edu.it/": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "HTTP 404",
       "name": "IC PAOLO FRISI",
@@ -5480,7 +5484,7 @@
     },
     "https://www.icsprimolevi.edu.it/wp/": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "HTTP 404",
       "name": "IC PRIMO LEVI",
@@ -5490,17 +5494,17 @@
     },
     "http://www.icriccardomassa.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "Timeout",
       "name": "IC RICCARDO MASSA",
       "url": "http://www.icriccardomassa.it",
-      "error": "HTTPConnectionPool(host='www.icriccardomassa.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.icriccardomassa.it', port=80) at 0x75238d838750>, ",
+      "error": "HTTPConnectionPool(host='www.icriccardomassa.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.icriccardomassa.it', port=80) at 0x7a9810d90750>, ",
       "alerted": true
     },
     "http://www.icsallende.com": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC S. ALLENDE",
@@ -5510,7 +5514,7 @@
     },
     "http://icsiziano.jimdo.com/": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "SSL",
       "name": "IC SIZIANO",
@@ -5520,7 +5524,7 @@
     },
     "http://www.varese2pellico.ed.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC VARESE 2 PELLICO",
@@ -5530,7 +5534,7 @@
     },
     "http://www.istitutleopardi.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "LICEO LINGUISTICO LEOPARDI",
@@ -5540,7 +5544,7 @@
     },
     "http://www.sangiuseppevigevano.eu": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "SCUOLA SEC 1° GRADO\"S. GIUSEPPE\" Soc. Coop. Soc. Santa Caterina da Siena a r.l.",
@@ -5550,7 +5554,7 @@
     },
     "http://www.scuolaismc-calusco.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "SCUOLA SEC. 1° GRADO \"MARIA CONSOLATRICE\"",
@@ -5560,7 +5564,7 @@
     },
     "http://www.istitutoscolasticomilano.preziosine.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "Timeout",
       "name": "SCUOLA SECONDARIA DI 1° GR. PREZIOSISSIMO SANGUE",
@@ -5570,7 +5574,7 @@
     },
     "http://www.scuolesacrafamigliavoghera.com": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "SCUOLA SECONDARIA DI PRIMO GRADO \"SACRA FAMIGLIA\"",
@@ -5580,7 +5584,7 @@
     },
     "http://www.istitutobenini.eu": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "V. BENINI",
@@ -5590,17 +5594,17 @@
     },
     "http://www.istitutobachelet.it": {
       "first_seen": "2026-09-28",
-      "count": 224,
+      "count": 225,
       "last_seen": "2026-12-07",
       "category": "Timeout",
       "name": "VITTORIO BACHELET OGGIONO",
       "url": "http://www.istitutobachelet.it",
-      "error": "HTTPConnectionPool(host='www.istitutobachelet.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.istitutobachelet.it', port=80) at 0x75238cb71b50>",
+      "error": "HTTPConnectionPool(host='www.istitutobachelet.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.istitutobachelet.it', port=80) at 0x7a980ba7e290>",
       "alerted": true
     },
     "https://www.istitutomoreschi.edu.it/": {
       "first_seen": "2026-10-08",
-      "count": 190,
+      "count": 191,
       "last_seen": "2026-12-07",
       "category": "SSL",
       "name": "N. MORESCHI",
@@ -5610,7 +5614,7 @@
     },
     "http://www.comprensivomusicalecologno.edu.it": {
       "first_seen": "2026-10-29",
-      "count": 106,
+      "count": 107,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "IC MANZONI AD ORDINAM. MUSICALE",
@@ -5620,7 +5624,7 @@
     },
     "https://www.iclissonesecondo.edu.it/": {
       "first_seen": "2026-11-10",
-      "count": 68,
+      "count": 69,
       "last_seen": "2026-12-07",
       "category": "SSL",
       "name": "RITA LEVI MONTALCINI-1909-2012",
@@ -5630,7 +5634,7 @@
     },
     "http://www.icsanpaolodargon.edu.it": {
       "first_seen": "2026-11-16",
-      "count": 52,
+      "count": 53,
       "last_seen": "2026-12-07",
       "category": "DNS",
       "name": "\"VALLE D'ARGON\"",
@@ -5640,7 +5644,7 @@
     },
     "https://www.iisfrisi.edu.it/": {
       "first_seen": "2026-11-26",
-      "count": 25,
+      "count": 26,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "I.P. - P. FRISI - \"POLO DELL'OSPITALITA\"",
@@ -5650,7 +5654,7 @@
     },
     "http://www.islotto.edu.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "\"LORENZO LOTTO\"",
@@ -5660,7 +5664,7 @@
     },
     "http://icsantalucia.edu.it/": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "BERGAMO - S.LUCIA",
@@ -5670,7 +5674,7 @@
     },
     "http://www.icviapalmieri.edu.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "I.C DI VIA PALMIERI",
@@ -5680,7 +5684,7 @@
     },
     "http://www.collegiorotondi.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "IST PROF PER I SERVIZI COMMERCIALI COLLEGIO ROTONDI",
@@ -5690,7 +5694,7 @@
     },
     "http://www.casadegliangeli.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "Ist.Profes.-settore servizi-indirizzo:servizi socio-sanitari \"CASA DEGLI ANGELI\"",
@@ -5700,7 +5704,7 @@
     },
     "http://www.lazolla.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "LA ZOLLA",
@@ -5710,7 +5714,7 @@
     },
     "http://www.liceobramante.edu.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "LICEO - D. BRAMANTE",
@@ -5720,7 +5724,7 @@
     },
     "https://www.icpmonza.preziosine.it/": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. \"PREZIOSISSIMO SANGUE\"",
@@ -5730,7 +5734,7 @@
     },
     "http://www.aurorabachelet.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. BACHELET",
@@ -5740,7 +5744,7 @@
     },
     "http://www.scuolasanluigi.com": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. SAN LUIGI",
@@ -5750,7 +5754,7 @@
     },
     "http://www.istitutotirinnanzi.it": {
       "first_seen": "2026-11-27",
-      "count": 22,
+      "count": 23,
       "last_seen": "2026-12-07",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. SAN MASSIMILIANO KOLBE",
@@ -5760,7 +5764,7 @@
     },
     "http://www.icsrizzoli.edu.it": {
       "first_seen": "2026-11-29",
-      "count": 16,
+      "count": 17,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "IC A. RIZZOLI",
@@ -5770,7 +5774,7 @@
     },
     "https://icsestopascoli.edu.it/": {
       "first_seen": "2026-11-29",
-      "count": 16,
+      "count": 17,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "IC G.PASCOLI",
@@ -5780,7 +5784,7 @@
     },
     "http://www.canossianecomo.it": {
       "first_seen": "2026-11-29",
-      "count": 16,
+      "count": 17,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "ISTITUTO \"MATILDE DI CANOSSA\"",
@@ -5790,7 +5794,7 @@
     },
     "http://www.istitutomanzoni.org": {
       "first_seen": "2026-11-29",
-      "count": 16,
+      "count": 17,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "ISTITUTO SUPERIORE PARITARIO MANZONI",
@@ -5800,7 +5804,7 @@
     },
     "http://www.iemcandia.org": {
       "first_seen": "2026-11-29",
-      "count": 16,
+      "count": 17,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "LICEO LINGUISTICO \"M. CANDIA\"",
@@ -5810,7 +5814,7 @@
     },
     "http://www.galileierba.edu.it": {
       "first_seen": "2026-11-29",
-      "count": 16,
+      "count": 17,
       "last_seen": "2026-12-07",
       "category": "HTTP 403",
       "name": "LS GALILEO GALILEI",
@@ -5818,68 +5822,23 @@
       "error": "403 Client Error: Forbidden for url: https://www.galileierba.edu.it/",
       "alerted": true
     },
-    "https://icsbonvesin.edu.it/": {
+    "http://www.bassi.edu.it": {
       "first_seen": "2026-12-07",
       "count": 1,
       "last_seen": "2026-12-07",
-      "category": "Timeout",
-      "name": "I.C. BONVESIN DE LA RIVA",
-      "url": "https://icsbonvesin.edu.it/",
-      "error": "HTTPSConnectionPool(host='icsbonvesin.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='icsbonvesin.edu.it', port=443) at 0x75238cda6a50>, 'Con"
+      "category": "Connessione",
+      "name": "I.T. AGOSTINO BASSI DI LODI",
+      "url": "http://www.bassi.edu.it",
+      "error": "HTTPConnectionPool(host='www.bassi.edu.it', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='www.bassi.edu.it', port=80): Failed to establish a new connec"
     },
-    "https://www.icleonardodavincisenago.edu.it/": {
+    "https://www.iccsmaleo.edu.it/": {
       "first_seen": "2026-12-07",
       "count": 1,
       "last_seen": "2026-12-07",
-      "category": "Timeout",
-      "name": "I.C. LEONARDO DA VINCI",
-      "url": "https://www.icleonardodavincisenago.edu.it/",
-      "error": "HTTPSConnectionPool(host='www.icleonardodavincisenago.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icleonardodavincisenago.edu.it', po"
-    },
-    "http://www.icscanegrate.edu.it": {
-      "first_seen": "2026-12-07",
-      "count": 1,
-      "last_seen": "2026-12-07",
-      "category": "Timeout",
-      "name": "IC ALDO MORO",
-      "url": "http://www.icscanegrate.edu.it",
-      "error": "HTTPConnectionPool(host='www.icscanegrate.edu.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.icscanegrate.edu.it', port=80) at 0x75238cff6950>"
-    },
-    "https://icscarducci.edu.it/": {
-      "first_seen": "2026-12-07",
-      "count": 1,
-      "last_seen": "2026-12-07",
-      "category": "Timeout",
-      "name": "IC CARDUCCI",
-      "url": "https://icscarducci.edu.it/",
-      "error": "HTTPSConnectionPool(host='icscarducci.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='icscarducci.edu.it', port=443) at 0x75238d266310>, 'Con"
-    },
-    "http://www.icgalbusera.edu.it": {
-      "first_seen": "2026-12-07",
-      "count": 1,
-      "last_seen": "2026-12-07",
-      "category": "Timeout",
-      "name": "IC ROSANNA GALBUSERA",
-      "url": "http://www.icgalbusera.edu.it",
-      "error": "HTTPConnectionPool(host='www.icgalbusera.edu.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.icgalbusera.edu.it', port=80) at 0x75238c74e350>, "
-    },
-    "http://www.liceo-melzocassano.edu.it": {
-      "first_seen": "2026-12-07",
-      "count": 1,
-      "last_seen": "2026-12-07",
-      "category": "Timeout",
-      "name": "LICEO - G. BRUNO",
-      "url": "http://www.liceo-melzocassano.edu.it",
-      "error": "HTTPConnectionPool(host='www.liceo-melzocassano.edu.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.liceo-melzocassano.edu.it', port=80) at 0x7"
-    },
-    "https://iclissoneprimo.edu.it/scuola-secondaria-di-i-grado-benedetto-croce/": {
-      "first_seen": "2026-12-07",
-      "count": 1,
-      "last_seen": "2026-12-07",
-      "category": "Timeout",
-      "name": "VIA MARIANI",
-      "url": "https://iclissoneprimo.edu.it/scuola-secondaria-di-i-grado-benedetto-croce/",
-      "error": "HTTPSConnectionPool(host='iclissoneprimo.edu.it', port=443): Max retries exceeded with url: /scuola-secondaria-di-i-grado-benedetto-croce/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='iclisso"
+      "category": "Connessione",
+      "name": "IC ALDO MORO DI MALEO",
+      "url": "https://www.iccsmaleo.edu.it/",
+      "error": "HTTPSConnectionPool(host='www.iccsmaleo.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.iccsmaleo.edu.it', port=443): Failed to establish "
     }
   }
 }

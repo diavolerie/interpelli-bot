@@ -1605,6 +1605,7 @@
       "16475d6b7286ffbe",
       "1948d52cfe4975c4",
       "2043aff3e89ea594",
+      "39561881a8501357",
       "3da1c7d493db5ae9",
       "5e3fe59d237516e6",
       "7290b5263a7ad7aa",
@@ -2465,9 +2466,11 @@
       "0977fb2d8646b4c2",
       "09ef642bc8f95511",
       "12ec20c1f8b0a77f",
+      "17c3de06ccf7fa86",
       "219b5c4bdc15f586",
       "2573aad925c14923",
       "28e6677cb2b53b88",
+      "3ce4c9bddbf06cc4",
       "3e56812d9d136fd9",
       "4129454bb8a12188",
       "475b15caff4709e6",
@@ -2476,6 +2479,7 @@
       "b42824e29cceb84f",
       "b502301af97b56b5",
       "c8fc58bb256fe06e",
+      "df93efe2b1e5571a",
       "e1b99f385fa9b5c9",
       "e9bf0244af7af828"
     ],
@@ -3137,8 +3141,10 @@
       "22e888196d5a9a9e",
       "3275009898469631",
       "333e0701eee5ebca",
+      "38644c1a14137b56",
       "390182dbe768e947",
       "3ab138065a12c189",
+      "3bdbfd3df10224c2",
       "40b750d74c323582",
       "4e565a9fdee562c5",
       "522798ff2e1632dc",
@@ -3160,6 +3166,7 @@
       "a1c0f719c3e34bdb",
       "a760a46e091e1643",
       "ab058004522ba9bc",
+      "b392f5d1a5c2b0a2",
       "b4adf8c6ad9c91eb",
       "b5f228807824e867",
       "b6d3b43878afaf9a",
@@ -3191,6 +3198,7 @@
       "3cfa9142ee78c6cf",
       "71b7f55d89371cd6",
       "89f7f11f30b0bc71",
+      "98ba2be62561f30b",
       "9aedb7fae3c2d480",
       "c75be753fe8c5da0",
       "da352b25e74c94ac",
@@ -3580,7 +3588,8 @@
       "d924a7cce7b86ed6",
       "e3c36fb1cd9a0fdd",
       "f5f2fd96a6c65845",
-      "f79ce9006f1b78ad"
+      "f79ce9006f1b78ad",
+      "fcbe2e4d4bd43e06"
     ],
     "https://scuolavedano.edu.it/": [
       "0267541dd8367a01",
@@ -4104,6 +4113,7 @@
       "642960acc9bfa473",
       "647d885558488273",
       "6be48ee056aa683f",
+      "7a8d91410d98a9f1",
       "7be666f7d1039e7e",
       "843233f4f57bbca0",
       "8ec46fb9f0fad725",
@@ -4123,6 +4133,7 @@
       "c1efefb1262806a6",
       "cb8445c41dd68965",
       "cb98cb9522254855",
+      "d1cbe33eaea461b3",
       "d73db7c9b779e2d2",
       "dbf9ac31ad741b45",
       "de43ee1b9399018c",
@@ -4884,6 +4895,7 @@
       "3a5952c0ed832ba9",
       "61ab53348272a46e",
       "6b489c928f6c9d92",
+      "79e6cf77da123a97",
       "9c3e4242803ce5da",
       "aece83627f73dff8",
       "b9f55ccbfc59f991",
@@ -5748,7 +5760,7 @@
   "failures": {
     "http://www.istitutoargentia.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "ARGENTIA-MAJORANA",
@@ -5758,7 +5770,7 @@
     },
     "http://www.europaunitaenriques.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "EUROPA UNITA",
@@ -5768,7 +5780,7 @@
     },
     "http://WWW.ICMARTIRILIBERTA.IT": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "I.C. CITTA' DI CHIARI",
@@ -5778,7 +5790,7 @@
     },
     "http://www.icsviacrocerossa.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "I.C. MARGHERITA HACK",
@@ -5788,7 +5800,7 @@
     },
     "http://wwwicdello.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC AGOSTI DELLO",
@@ -5798,7 +5810,7 @@
     },
     "http://www.icscaterinamagenta.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC CARLO FONTANA",
@@ -5808,7 +5820,7 @@
     },
     "http://www.istitutoconfalonieri.gov.": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC CONFALONIERI",
@@ -5818,7 +5830,7 @@
     },
     "http://www.iscabrinii.edu.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC F. S. CABRINI",
@@ -5828,7 +5840,7 @@
     },
     "http://www.istitutocomprensivogalilei.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC GALILEI",
@@ -5838,17 +5850,17 @@
     },
     "http://www.ddmortara.it/wordpress/": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "Timeout",
       "name": "IC MORTARA",
       "url": "http://www.ddmortara.it/wordpress/",
-      "error": "HTTPConnectionPool(host='www.ddmortara.it', port=80): Max retries exceeded with url: /wordpress/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ddmortara.it', port=80) at 0x7f42d6ad6d50>, 'C",
+      "error": "HTTPConnectionPool(host='www.ddmortara.it', port=80): Max retries exceeded with url: /wordpress/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ddmortara.it', port=80) at 0x7f67c789e1d0>, 'C",
       "alerted": true
     },
     "http://www.icfrisimelegnano.edu.it/": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "HTTP 404",
       "name": "IC PAOLO FRISI",
@@ -5858,7 +5870,7 @@
     },
     "https://www.icsprimolevi.edu.it/wp/": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC PRIMO LEVI",
@@ -5868,17 +5880,17 @@
     },
     "http://www.icriccardomassa.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "Timeout",
       "name": "IC RICCARDO MASSA",
       "url": "http://www.icriccardomassa.it",
-      "error": "HTTPConnectionPool(host='www.icriccardomassa.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.icriccardomassa.it', port=80) at 0x7f42d61e0f10>, ",
+      "error": "HTTPConnectionPool(host='www.icriccardomassa.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.icriccardomassa.it', port=80) at 0x7f67c7e52c90>, ",
       "alerted": true
     },
     "http://www.icsallende.com": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC S. ALLENDE",
@@ -5888,7 +5900,7 @@
     },
     "http://icsiziano.jimdo.com/": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "SSL",
       "name": "IC SIZIANO",
@@ -5898,7 +5910,7 @@
     },
     "http://www.varese2pellico.ed.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC VARESE 2 PELLICO",
@@ -5908,7 +5920,7 @@
     },
     "http://www.istitutleopardi.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "LICEO LINGUISTICO LEOPARDI",
@@ -5918,7 +5930,7 @@
     },
     "http://www.scuolaismc-calusco.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "SCUOLA SEC. 1° GRADO \"MARIA CONSOLATRICE\"",
@@ -5928,7 +5940,7 @@
     },
     "http://www.istitutoscolasticomilano.preziosine.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "Timeout",
       "name": "SCUOLA SECONDARIA DI 1° GR. PREZIOSISSIMO SANGUE",
@@ -5938,7 +5950,7 @@
     },
     "http://www.scuolesacrafamigliavoghera.com": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "SCUOLA SECONDARIA DI PRIMO GRADO \"SACRA FAMIGLIA\"",
@@ -5948,7 +5960,7 @@
     },
     "http://www.istitutobenini.eu": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "V. BENINI",
@@ -5958,17 +5970,17 @@
     },
     "http://www.istitutobachelet.it": {
       "first_seen": "2026-09-28",
-      "count": 281,
+      "count": 282,
       "last_seen": "2026-12-29",
       "category": "Timeout",
       "name": "VITTORIO BACHELET OGGIONO",
       "url": "http://www.istitutobachelet.it",
-      "error": "HTTPConnectionPool(host='www.istitutobachelet.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.istitutobachelet.it', port=80) at 0x7f42d6feb650>",
+      "error": "HTTPConnectionPool(host='www.istitutobachelet.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.istitutobachelet.it', port=80) at 0x7f67c72f9550>",
       "alerted": true
     },
     "https://www.istitutomoreschi.edu.it/": {
       "first_seen": "2026-10-08",
-      "count": 247,
+      "count": 248,
       "last_seen": "2026-12-29",
       "category": "SSL",
       "name": "N. MORESCHI",
@@ -5978,7 +5990,7 @@
     },
     "http://www.comprensivomusicalecologno.edu.it": {
       "first_seen": "2026-10-29",
-      "count": 163,
+      "count": 164,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "IC MANZONI AD ORDINAM. MUSICALE",
@@ -5988,7 +6000,7 @@
     },
     "https://www.iclissonesecondo.edu.it/": {
       "first_seen": "2026-11-10",
-      "count": 125,
+      "count": 126,
       "last_seen": "2026-12-29",
       "category": "SSL",
       "name": "RITA LEVI MONTALCINI-1909-2012",
@@ -5998,7 +6010,7 @@
     },
     "http://www.icsanpaolodargon.edu.it": {
       "first_seen": "2026-11-16",
-      "count": 109,
+      "count": 110,
       "last_seen": "2026-12-29",
       "category": "DNS",
       "name": "\"VALLE D'ARGON\"",
@@ -6008,7 +6020,7 @@
     },
     "https://www.iisfrisi.edu.it/": {
       "first_seen": "2026-11-26",
-      "count": 82,
+      "count": 83,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.P. - P. FRISI - \"POLO DELL'OSPITALITA\"",
@@ -6018,7 +6030,7 @@
     },
     "https://www.jacoponizzola.edu.it/": {
       "first_seen": "2026-12-09",
-      "count": 53,
+      "count": 54,
       "last_seen": "2026-12-29",
       "category": "HTTP 503",
       "name": "I.T. ECONOMICO E TECNOLOGICO- J. NIZZOLA",
@@ -6028,7 +6040,7 @@
     },
     "http://www.sangiuseppevigevano.eu": {
       "first_seen": "2026-12-13",
-      "count": 48,
+      "count": 49,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "SCUOLA SEC 1° GRADO\"S. GIUSEPPE\" Soc. Coop. Soc. Santa Caterina da Siena a r.l.",
@@ -6038,7 +6050,7 @@
     },
     "http://www.islotto.edu.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "\"LORENZO LOTTO\"",
@@ -6048,7 +6060,7 @@
     },
     "http://icsantalucia.edu.it/": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "BERGAMO - S.LUCIA",
@@ -6058,7 +6070,7 @@
     },
     "http://www.icviapalmieri.edu.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "I.C DI VIA PALMIERI",
@@ -6068,7 +6080,7 @@
     },
     "http://www.collegiorotondi.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "IST PROF PER I SERVIZI COMMERCIALI COLLEGIO ROTONDI",
@@ -6078,7 +6090,7 @@
     },
     "http://www.casadegliangeli.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "Ist.Profes.-settore servizi-indirizzo:servizi socio-sanitari \"CASA DEGLI ANGELI\"",
@@ -6088,7 +6100,7 @@
     },
     "http://www.lazolla.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "LA ZOLLA",
@@ -6098,7 +6110,7 @@
     },
     "http://www.liceobramante.edu.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "LICEO - D. BRAMANTE",
@@ -6108,7 +6120,7 @@
     },
     "https://www.icpmonza.preziosine.it/": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. \"PREZIOSISSIMO SANGUE\"",
@@ -6118,7 +6130,7 @@
     },
     "http://www.aurorabachelet.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. BACHELET",
@@ -6128,7 +6140,7 @@
     },
     "http://www.scuolasancarlo.net": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. SAN CARLO",
@@ -6138,7 +6150,7 @@
     },
     "http://www.scuolasanluigi.com": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. SAN LUIGI",
@@ -6148,7 +6160,7 @@
     },
     "http://www.istitutotirinnanzi.it": {
       "first_seen": "2026-12-26",
-      "count": 11,
+      "count": 12,
       "last_seen": "2026-12-29",
       "category": "Connessione",
       "name": "SCUOLA SECONDARIA DI 1° GR. SAN MASSIMILIANO KOLBE",
@@ -6158,7 +6170,7 @@
     },
     "http://www.itetmaggiolini.edu.it": {
       "first_seen": "2026-12-26",
-      "count": 8,
+      "count": 9,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.T. ECON. E TECNOL. - A. MAGGIOLINI",
@@ -6168,7 +6180,7 @@
     },
     "http://www.icsrizzoli.edu.it": {
       "first_seen": "2026-12-26",
-      "count": 8,
+      "count": 9,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC A. RIZZOLI",
@@ -6178,7 +6190,7 @@
     },
     "https://icsestopascoli.edu.it/": {
       "first_seen": "2026-12-26",
-      "count": 8,
+      "count": 9,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC G.PASCOLI",
@@ -6188,7 +6200,7 @@
     },
     "http://www.canossianecomo.it": {
       "first_seen": "2026-12-26",
-      "count": 8,
+      "count": 9,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ISTITUTO \"MATILDE DI CANOSSA\"",
@@ -6198,7 +6210,7 @@
     },
     "http://www.istitutomanzoni.org": {
       "first_seen": "2026-12-26",
-      "count": 8,
+      "count": 9,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ISTITUTO SUPERIORE PARITARIO MANZONI",
@@ -6208,7 +6220,7 @@
     },
     "http://www.iemcandia.org": {
       "first_seen": "2026-12-26",
-      "count": 8,
+      "count": 9,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "LICEO LINGUISTICO \"M. CANDIA\"",
@@ -6218,7 +6230,7 @@
     },
     "http://www.galileierba.edu.it": {
       "first_seen": "2026-12-26",
-      "count": 8,
+      "count": 9,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "LS GALILEO GALILEI",
@@ -6228,903 +6240,963 @@
     },
     "http://www.iisghisleri.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "\"A. GHISLERI - BELTRAMI\"",
       "url": "http://www.iisghisleri.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.iisghisleri.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.iisghisleri.edu.it/",
+      "alerted": true
     },
     "https://iisdandolo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "\"DANDOLO\" - CORZANO",
       "url": "https://iisdandolo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://iisdandolo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://iisdandolo.edu.it/",
+      "alerted": true
     },
     "http://www.liceomanin-cr.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "\"DANIELE MANIN\"",
       "url": "http://www.liceomanin-cr.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://www.liceomanin-cr.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.liceomanin-cr.edu.it/",
+      "alerted": true
     },
     "https://www.poloromani.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "\"G. ROMANI\"",
       "url": "https://www.poloromani.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://www.poloromani.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.poloromani.edu.it/",
+      "alerted": true
     },
     "https://icginostradacasirate.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "\"GINO STRADA\" - CASIRATE",
       "url": "https://icginostradacasirate.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icginostradacasirate.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icginostradacasirate.edu.it/",
+      "alerted": true
     },
     "http://www.liceofederici.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "\"LORENZO FEDERICI\"",
       "url": "http://www.liceofederici.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.liceofederici.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.liceofederici.edu.it/",
+      "alerted": true
     },
     "http://www.liceomanzonilecco.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ALESSANDRO MANZONI",
       "url": "http://www.liceomanzonilecco.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.liceomanzonilecco.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.liceomanzonilecco.edu.it/",
+      "alerted": true
     },
     "https://istitutodonadoni.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "BERGAMO - DONADONI",
       "url": "https://istitutodonadoni.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://istitutodonadoni.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://istitutodonadoni.edu.it/",
+      "alerted": true
     },
     "http://www.iccostavolpino.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "COSTA VOLPINO",
       "url": "http://www.iccostavolpino.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.iccostavolpino.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.iccostavolpino.edu.it/",
+      "alerted": true
     },
     "http://icsavio.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ENZO BONTEMPI",
       "url": "http://icsavio.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://icsavio.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icsavio.edu.it/",
+      "alerted": true
     },
     "https://icgio23.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "GIOVANNI XXIII",
       "url": "https://icgio23.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icgio23.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icgio23.edu.it/",
+      "alerted": true
     },
     "http://www.icceresara.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I. C. CERESARA",
       "url": "http://www.icceresara.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icceresara.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icceresara.edu.it/",
+      "alerted": true
     },
     "https://icnord2brescia.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I. C. NORD 2 BRESCIA",
       "url": "https://icnord2brescia.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icnord2brescia.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icnord2brescia.edu.it/",
+      "alerted": true
     },
     "https://icurgnano.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. \"B. COLLEONI\" URGNANO",
       "url": "https://icurgnano.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icurgnano.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icurgnano.edu.it/",
+      "alerted": true
     },
     "https://stoppanicomprensivo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. A. STOPPANI LECCO 3",
       "url": "https://stoppanicomprensivo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://stoppanicomprensivo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://stoppanicomprensivo.edu.it/",
+      "alerted": true
     },
     "https://icsanzenomontirone.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. BERTHER S.ZENO-MONTIRONE",
       "url": "https://icsanzenomontirone.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icsanzenomontirone.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icsanzenomontirone.edu.it/",
+      "alerted": true
     },
     "http://www.comprensivocrespi.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. BUSTO A. \"E. CRESPI\"",
       "url": "http://www.comprensivocrespi.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.comprensivocrespi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.comprensivocrespi.edu.it/",
+      "alerted": true
     },
     "http://www.icscivate.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. CIVATE",
       "url": "http://www.icscivate.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icscivate.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icscivate.edu.it/",
+      "alerted": true
     },
     "https://iccucciago.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. CUCCIAGO-GRANDATE-CASNATE",
       "url": "https://iccucciago.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://iccucciago.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://iccucciago.edu.it/",
+      "alerted": true
     },
     "http://www.comprensivodicurtatone.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. CURTATONE",
       "url": "http://www.comprensivodicurtatone.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.comprensivodicurtatone.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.comprensivodicurtatone.edu.it/",
+      "alerted": true
     },
     "https://icdosolopomponescoviadana.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. DOSOLO POMPONESCO VIADANA",
       "url": "https://icdosolopomponescoviadana.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icdosolopomponescoviadana.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icdosolopomponescoviadana.edu.it/",
+      "alerted": true
     },
     "http://www.icsfinomornasco.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. FINO MORNASCO",
       "url": "http://www.icsfinomornasco.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icsfinomornasco.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icsfinomornasco.edu.it/",
+      "alerted": true
     },
     "http://www.icsgalbiate.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. GALBIATE",
       "url": "http://www.icsgalbiate.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icsgalbiate.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icsgalbiate.edu.it/",
+      "alerted": true
     },
     "https://iclomazzo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. LOMAZZO",
       "url": "https://iclomazzo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://iclomazzo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://iclomazzo.edu.it/",
+      "alerted": true
     },
     "https://icmantova1.edu.it/luogo/p-zza-seminario-4/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. MANTOVA 1",
       "url": "https://icmantova1.edu.it/luogo/p-zza-seminario-4/",
-      "error": "403 Client Error: Forbidden for url: https://icmantova1.edu.it/luogo/p-zza-seminario-4/"
+      "error": "403 Client Error: Forbidden for url: https://icmantova1.edu.it/luogo/p-zza-seminario-4/",
+      "alerted": true
     },
     "https://icmolinovecchio.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. MOLINO VECCHIO",
       "url": "https://icmolinovecchio.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icmolinovecchio.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icmolinovecchio.edu.it/",
+      "alerted": true
     },
     "http://www.icsmolteno.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. MOLTENO",
       "url": "http://www.icsmolteno.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icsmolteno.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icsmolteno.edu.it/",
+      "alerted": true
     },
     "https://icolgiatemolgora.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. OLGIATE MOLGORA",
       "url": "https://icolgiatemolgora.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icolgiatemolgora.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icolgiatemolgora.edu.it/",
+      "alerted": true
     },
     "https://icdonadonisarnico.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. SARNICO - E. DONADONI",
       "url": "https://icdonadonisarnico.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icdonadonisarnico.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icdonadonisarnico.edu.it/",
+      "alerted": true
     },
     "https://www.icterzani.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. TIZIANO TERZANI",
       "url": "https://www.icterzani.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://www.icterzani.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icterzani.edu.it/",
+      "alerted": true
     },
     "http://www.icsvalmadrera.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. VALMADRERA",
       "url": "http://www.icsvalmadrera.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icsvalmadrera.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icsvalmadrera.edu.it/",
+      "alerted": true
     },
     "https://scuolavedano.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. VEDANO OLONA \"S.PELLICO\"",
       "url": "https://scuolavedano.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://scuolavedano.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://scuolavedano.edu.it/",
+      "alerted": true
     },
     "https://icbressoviadonsturzo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. VIA DON STURZO",
       "url": "https://icbressoviadonsturzo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icbressoviadonsturzo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icbressoviadonsturzo.edu.it/",
+      "alerted": true
     },
     "https://icviapalestroabbiategrasso.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C. VIA PALESTRO",
       "url": "https://icviapalestroabbiategrasso.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icviapalestroabbiategrasso.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icviapalestroabbiategrasso.edu.it/",
+      "alerted": true
     },
     "https://icvoltalazzate.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C.\" A. VOLTA\"/ LAZZATE",
       "url": "https://icvoltalazzate.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icvoltalazzate.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icvoltalazzate.edu.it/",
+      "alerted": true
     },
     "https://icinverigo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C.S. CARLO BIANCHI",
       "url": "https://icinverigo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icinverigo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icinverigo.edu.it/",
+      "alerted": true
     },
     "http://www.icsdonticozzi.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C.S. DON G. TICOZZI - LECCO 2",
       "url": "http://www.icsdonticozzi.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icsdonticozzi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icsdonticozzi.edu.it/",
+      "alerted": true
     },
     "https://www.icslavallettabrianza.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.C.S. DON PIERO POINTINGER",
       "url": "https://www.icslavallettabrianza.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://www.icslavallettabrianza.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icslavallettabrianza.edu.it/",
+      "alerted": true
     },
     "http://www.bertacchi.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.I.S. \"GIOVANNI BERTACCHI\" LECCO",
       "url": "http://www.bertacchi.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.bertacchi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.bertacchi.edu.it/",
+      "alerted": true
     },
     "https://isrota.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.I.S. \"LORENZO ROTA\" DI CALOLZIOCORTE",
       "url": "https://isrota.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://isrota.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://isrota.edu.it/",
+      "alerted": true
     },
     "http://www.ipseinaudilodi.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "I.P. LUIGI EINAUDI DI LODI",
       "url": "http://www.ipseinaudilodi.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.ipseinaudilodi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.ipseinaudilodi.edu.it/",
+      "alerted": true
     },
     "https://icsdiazvaprio.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC A. DIAZ",
       "url": "https://icsdiazvaprio.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icsdiazvaprio.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icsdiazvaprio.edu.it/",
+      "alerted": true
     },
     "https://isc-paganelli.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC BALILLA PAGANELLI",
       "url": "https://isc-paganelli.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://isc-paganelli.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://isc-paganelli.edu.it/",
+      "alerted": true
     },
     "https://icbuscaglia.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC CARLO E. BUSCAGLIA",
       "url": "https://icbuscaglia.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icbuscaglia.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icbuscaglia.edu.it/",
+      "alerted": true
     },
     "https://www.iccasorateprimo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC CASORATE PRIMO",
       "url": "https://www.iccasorateprimo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://www.iccasorateprimo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.iccasorateprimo.edu.it/",
+      "alerted": true
     },
     "https://iccremadue.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC CREMA DUE",
       "url": "https://iccremadue.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://iccremadue.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://iccremadue.edu.it/",
+      "alerted": true
     },
     "https://cremauno.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC CREMA UNO",
       "url": "https://cremauno.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://cremauno.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://cremauno.edu.it/",
+      "alerted": true
     },
     "http://www.iccremonauno.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC CREMONA UNO",
       "url": "http://www.iccremonauno.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.iccremonauno.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.iccremonauno.edu.it/",
+      "alerted": true
     },
     "http://www.comprensivodante.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC DANTE ALIGHIERI",
       "url": "http://www.comprensivodante.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.comprensivodante.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.comprensivodante.edu.it/",
+      "alerted": true
     },
     "http://www.icdemarchi.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC DE MARCHI",
       "url": "http://www.icdemarchi.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icdemarchi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icdemarchi.edu.it/",
+      "alerted": true
     },
     "https://www.comprensivocarugate.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC DI CARUGATE",
       "url": "https://www.comprensivocarugate.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://www.comprensivocarugate.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.comprensivocarugate.edu.it/",
+      "alerted": true
     },
     "https://iccasalpusterlengo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC DI CASALPUSTERLENGO",
       "url": "https://iccasalpusterlengo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://iccasalpusterlengo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://iccasalpusterlengo.edu.it/",
+      "alerted": true
     },
     "http://www.icmarcallo.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC E. DE AMICIS",
       "url": "http://www.icmarcallo.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icmarcallo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icmarcallo.edu.it/",
+      "alerted": true
     },
     "https://icserasmo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC ERASMO DA ROTTERDAM",
       "url": "https://icserasmo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icserasmo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icserasmo.edu.it/",
+      "alerted": true
     },
     "https://icfalbor.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC FALCONE BORSELLINO-OFFANENGO",
       "url": "https://icfalbor.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icfalbor.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icfalbor.edu.it/",
+      "alerted": true
     },
     "https://icscastano.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC G. FALCONE E P. BORSELLINO",
       "url": "https://icscastano.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icscastano.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icscastano.edu.it/",
+      "alerted": true
     },
     "https://iscgaribaldi.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC G. GARIBALDI",
       "url": "https://iscgaribaldi.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://iscgaribaldi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://iscgaribaldi.edu.it/",
+      "alerted": true
     },
     "http://www.icperasso.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC G.B. PERASSO",
       "url": "http://www.icperasso.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icperasso.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icperasso.edu.it/",
+      "alerted": true
     },
     "http://www.istitutodezza.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC G.DEZZA",
       "url": "http://www.istitutodezza.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.istitutodezza.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.istitutodezza.edu.it/",
+      "alerted": true
     },
     "http://www.icdarfo1.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC I^ DARFO BOARIO TERME",
       "url": "http://www.icdarfo1.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icdarfo1.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icdarfo1.edu.it/",
+      "alerted": true
     },
     "https://comprensivogaggiano.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC LEONARDO DA VINCI",
       "url": "https://comprensivogaggiano.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://comprensivogaggiano.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://comprensivogaggiano.edu.it/",
+      "alerted": true
     },
     "https://icmatteidivittorio.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC MATTEI - DI VITTORIO",
       "url": "https://icmatteidivittorio.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icmatteidivittorio.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icmatteidivittorio.edu.it/",
+      "alerted": true
     },
     "https://icnord1brescia.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC NORD 1 BRESCIA",
       "url": "https://icnord1brescia.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icnord1brescia.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icnord1brescia.edu.it/",
+      "alerted": true
     },
     "http://thouargonzaga.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC P. THOUAR E L. GONZAGA",
       "url": "http://thouargonzaga.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://thouargonzaga.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://thouargonzaga.edu.it/",
+      "alerted": true
     },
     "http://www.icpaderno.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC PADERNO DUGNANO VIA MANZONI",
       "url": "http://www.icpaderno.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icpaderno.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icpaderno.edu.it/",
+      "alerted": true
     },
     "https://icacerbi.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC PAVIA VIA ACERBI",
       "url": "https://icacerbi.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icacerbi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icacerbi.edu.it/",
+      "alerted": true
     },
     "http://www.comprensivocosta.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 503",
       "name": "IC PIAZZA COSTA",
       "url": "http://www.comprensivocosta.edu.it",
-      "error": "503 Server Error: Service Unavailable for url: https://www.comprensivocosta.edu.it/"
+      "error": "503 Server Error: Service Unavailable for url: https://www.comprensivocosta.edu.it/",
+      "alerted": true
     },
     "http://www.icpontelambro.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC PONTE LAMBRO",
       "url": "http://www.icpontelambro.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icpontelambro.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icpontelambro.edu.it/",
+      "alerted": true
     },
     "https://icrezzato.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC REZZATO",
       "url": "https://icrezzato.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icrezzato.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icrezzato.edu.it/",
+      "alerted": true
     },
     "http://www.gorgoscuola.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC RITA LEVI MONTALCINI",
       "url": "http://www.gorgoscuola.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://icmontalcinigorgonzola.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icmontalcinigorgonzola.edu.it/",
+      "alerted": true
     },
     "https://icspellico.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC S.PELLICO",
       "url": "https://icspellico.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icspellico.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icspellico.edu.it/",
+      "alerted": true
     },
     "http://www.iccdacquistomonza.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC SALVO D'ACQUISTO/ MONZA",
       "url": "http://www.iccdacquistomonza.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.iccdacquistomonza.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.iccdacquistomonza.edu.it/",
+      "alerted": true
     },
     "http://www.is1suzzara.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC SUZZARA 1 \"MARGHERITA HACK\"",
       "url": "http://www.is1suzzara.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.is1suzzara.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.is1suzzara.edu.it/",
+      "alerted": true
     },
     "http://www.istitutocialdini.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC VIA CIALDINI/MEDA",
       "url": "http://www.istitutocialdini.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.istitutocialdini.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.istitutocialdini.edu.it/",
+      "alerted": true
     },
     "http://www.icvialiberta.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC VIA LIBERTA'",
       "url": "http://www.icvialiberta.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icvialiberta.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icvialiberta.edu.it/",
+      "alerted": true
     },
     "http://www.icsauro-brugherio.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC VIA N.SAURO/BRUGHERIO",
       "url": "http://www.icsauro-brugherio.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icsauro-brugherio.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icsauro-brugherio.edu.it/",
+      "alerted": true
     },
     "https://icsviapapagiovannipaolo2.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC VIA PAPA GIOVANNI PAOLO II",
       "url": "https://icsviapapagiovannipaolo2.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icsviapapagiovannipaolo2.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icsviapapagiovannipaolo2.edu.it/",
+      "alerted": true
     },
     "http://www.icviabottovigevano.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC VIGEVANO VIA BOTTO",
       "url": "http://www.icviabottovigevano.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icviabottovigevano.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icviabottovigevano.edu.it/",
+      "alerted": true
     },
     "https://ic25aprilecormano.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC XXV APRILE",
       "url": "https://ic25aprilecormano.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://ic25aprilecormano.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://ic25aprilecormano.edu.it/",
+      "alerted": true
     },
     "http://www.istitutocomprensivorosate.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IC. DI ROSATE",
       "url": "http://www.istitutocomprensivorosate.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.istitutocomprensivorosate.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.istitutocomprensivorosate.edu.it/",
+      "alerted": true
     },
     "https://icadro.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ICS \"PAOLO BORSELLINO\" ADRO",
       "url": "https://icadro.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icadro.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icadro.edu.it/",
+      "alerted": true
     },
     "https://antoniettiseo.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IIS ANTONIETTI - ISEO",
       "url": "https://antoniettiseo.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://antoniettiseo.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://antoniettiseo.edu.it/",
+      "alerted": true
     },
     "http://www.iccoccaglio.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "IST. COMPRENSIVO COCCAGLIO",
       "url": "http://www.iccoccaglio.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.iccoccaglio.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.iccoccaglio.edu.it/",
+      "alerted": true
     },
     "https://ictrescorebalneario.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ISTITUTO COMPRENSIVO TRESCORE",
       "url": "https://ictrescorebalneario.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://ictrescorebalneario.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://ictrescorebalneario.edu.it/",
+      "alerted": true
     },
     "http://www.falconeiis.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ISTITUTO SUPERIORE \"GIOVANNI FALCONE\"",
       "url": "http://www.falconeiis.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.falconeiis.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.falconeiis.edu.it/",
+      "alerted": true
     },
     "https://iisgalvanimi.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "L. GALVANI",
       "url": "https://iisgalvanimi.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://iisgalvanimi.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://iisgalvanimi.edu.it/",
+      "alerted": true
     },
     "http://www.liceoanguissola.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "L.SC.UMANE\"S. ANGUISSOLA\"",
       "url": "http://www.liceoanguissola.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.liceoanguissola.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.liceoanguissola.edu.it/",
+      "alerted": true
     },
     "https://icleffe.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "LEFFE",
       "url": "https://icleffe.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://icleffe.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://icleffe.edu.it/",
+      "alerted": true
     },
     "https://primolevibollate.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "LICEO E ISTITUTO TECNICO - P. LEVI",
       "url": "https://primolevibollate.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://primolevibollate.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://primolevibollate.edu.it/",
+      "alerted": true
     },
     "http://www.teresaciceri.eu": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "LICEO TERESA CICERI",
       "url": "http://www.teresaciceri.eu",
-      "error": "403 Client Error: Forbidden for url: https://liceoteresaciceri.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://liceoteresaciceri.edu.it/",
+      "alerted": true
     },
     "http://www.liceogambara.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "LICEO VERONICA GAMBARA",
       "url": "http://www.liceogambara.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.liceogambara.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.liceogambara.edu.it/",
+      "alerted": true
     },
     "https://omnicomprensivodecioceleri.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "LOVERE",
       "url": "https://omnicomprensivodecioceleri.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://omnicomprensivodecioceleri.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://omnicomprensivodecioceleri.edu.it/",
+      "alerted": true
     },
     "http://www.icmozzanica.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "MOZZANICA \"L. DA VINCI\"",
       "url": "http://www.icmozzanica.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icmozzanica.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.icmozzanica.edu.it/",
+      "alerted": true
     },
     "https://istitutocomprensivocuggiono.edu.it/": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "RITA LEVI MONTALCINI",
       "url": "https://istitutocomprensivocuggiono.edu.it/",
-      "error": "403 Client Error: Forbidden for url: https://istitutocomprensivocuggiono.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://istitutocomprensivocuggiono.edu.it/",
+      "alerted": true
     },
     "http://www.scuolerovetta.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "ROVETTA - IC ANDREA FANTONI",
       "url": "http://www.scuolerovetta.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.scuolerovetta.edu.it/"
+      "error": "403 Client Error: Forbidden for url: https://www.scuolerovetta.edu.it/",
+      "alerted": true
     },
     "http://www.icvilla.edu.it": {
       "first_seen": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "last_seen": "2026-12-29",
       "category": "HTTP 403",
       "name": "VILLA D'ALME",
       "url": "http://www.icvilla.edu.it",
-      "error": "403 Client Error: Forbidden for url: https://www.icvilla.edu.it/"
-    },
-    "https://icdiazmeda.edu.it/": {
-      "first_seen": "2026-12-29",
-      "count": 1,
-      "last_seen": "2026-12-29",
-      "category": "Timeout",
-      "name": "IC A.DIAZ-MEDA",
-      "url": "https://icdiazmeda.edu.it/",
-      "error": "HTTPSConnectionPool(host='icdiazmeda.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='icdiazmeda.edu.it', port=443) at 0x7f42d5c25650>, 'Conne"
-    },
-    "https://ictrilussa.edu.it/struttura/scuola-secondaria-di-i-grado-via-graf-74/": {
-      "first_seen": "2026-12-29",
-      "count": 1,
-      "last_seen": "2026-12-29",
-      "category": "HTTP 403",
-      "name": "IC TRILUSSA",
-      "url": "https://ictrilussa.edu.it/struttura/scuola-secondaria-di-i-grado-via-graf-74/",
-      "error": "403 Client Error: Forbidden for url: https://ictrilussa.edu.it/struttura/scuola-secondaria-di-i-grado-via-graf-74/"
-    },
-    "https://liceomeda.edu.it/": {
-      "first_seen": "2026-12-29",
-      "count": 1,
-      "last_seen": "2026-12-29",
-      "category": "Timeout",
-      "name": "LICEO STATALE MARIE CURIE",
-      "url": "https://liceomeda.edu.it/",
-      "error": "HTTPSConnectionPool(host='liceomeda.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='liceomeda.edu.it', port=443) at 0x7f42d69f4a50>, 'Connect"
-    },
-    "http://scuolaebraicamilano.it": {
-      "first_seen": "2026-12-29",
-      "count": 1,
-      "last_seen": "2026-12-29",
-      "category": "Timeout",
-      "name": "SCUOLA SECONDARIA DI 1° GR. MARIO FALCO COMUNITA' EBRAICA",
-      "url": "http://scuolaebraicamilano.it",
-      "error": "HTTPConnectionPool(host='scuolaebraicamilano.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='scuolaebraicamilano.it', port=80) at 0x7f42d6029e90>, "
+      "error": "403 Client Error: Forbidden for url: https://www.icvilla.edu.it/",
+      "alerted": true
     }
   }
 }
